@@ -429,7 +429,7 @@ Example `.vscode/mcp.json` with Microsoft Learn and Azure MCP:
 
 # 12. Design-pattern skills
 
-The four skills below were copied from `C:\Users\joao.reis\.cursor\skills` into the repository [`skills/`](skills/) folder. They cover Gang of Four pattern selection, creational, structural, and behavioral patterns, with C#/.NET-specific guidance.
+The four skills are into the repository [`skills/`](skills/) folder. They cover Gang of Four pattern selection, creational, structural, and behavioral patterns, with C#/.NET-specific guidance.
 
 - [Design-pattern overview](skills/design-patterns-overview/SKILL.md)
   - [Quick catalog](skills/design-patterns-overview/catalog.md)
